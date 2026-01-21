@@ -1,0 +1,17 @@
+{
+  "name": "performance_agent",
+  "description": "Performance & reliability review: complexity, DB calls, caching, concurrency.",
+  "version": "1.0.0",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "capabilities": {},
+  "skills": [
+    {
+      "id": "performance_review",
+      "name": "Performance Review",
+      "description": "Identify performance bottlenecks and reliability risks",
+      "tags": ["performance", "latency", "scalability", "reliability"]
+    }
+  ],
+  "url": "http://localhost:8001/a2a/performance_agent"
+}

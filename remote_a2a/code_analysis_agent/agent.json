@@ -1,0 +1,17 @@
+{
+  "name": "code_analysis_agent",
+  "description": "Deep code review: correctness, architecture, refactors, edge cases.",
+  "version": "1.0.0",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "capabilities": {},
+  "skills": [
+    {
+      "id": "code_review",
+      "name": "Code Review & Refactoring",
+      "description": "Review code for correctness, design, and refactoring steps",
+      "tags": ["code", "review", "refactor", "architecture"]
+    }
+  ],
+  "url": "http://localhost:8001/a2a/code_analysis_agent"
+}

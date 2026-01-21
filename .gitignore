@@ -1,0 +1,7 @@
+adk-demo/
+__pycache__/
+*.pyc
+.DS_Store
+logs/*.jsonl
+demo_agent/.env
+.vscode/

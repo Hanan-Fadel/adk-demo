@@ -1,0 +1,17 @@
+{
+  "name": "test_agent",
+  "description": "Testing specialist: unit/integration tests, mocks, edge cases, coverage plan.",
+  "version": "1.0.0",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "capabilities": {},
+  "skills": [
+    {
+      "id": "test_planning",
+      "name": "Test Planning & Examples",
+      "description": "Generate test plans and example tests",
+      "tags": ["testing", "unit-tests", "integration-tests", "mocks"]
+    }
+  ],
+  "url": "http://localhost:8001/a2a/test_agent"
+}

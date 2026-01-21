@@ -1,0 +1,17 @@
+{
+  "name": "security_agent",
+  "description": "AppSec review: OWASP, auth, injection, secrets, supply-chain risks.",
+  "version": "1.0.0",
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "capabilities": {},
+  "skills": [
+    {
+      "id": "security_review",
+      "name": "Security Review",
+      "description": "Identify vulnerabilities and remediation steps",
+      "tags": ["security", "owasp", "auth", "injection"]
+    }
+  ],
+  "url": "http://localhost:8001/a2a/security_agent"
+}
